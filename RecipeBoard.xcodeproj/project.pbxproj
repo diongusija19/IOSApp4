@@ -1,0 +1,377 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BFFBFCB961E381F3400FC10 /* RecipeGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C78A1388D92B34B93331D84 /* RecipeGridView.swift */; };
+		10753E2BF2EE87EB63567FE6 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCCE342ED08B01CAF6D26346 /* SettingsView.swift */; };
+		2699978517C42A99913672E9 /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62AB04DC3CF36EC9F6C3937B /* RecipeDetailView.swift */; };
+		3C9E2DC8CB5E2F3D16090309 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F025A4EDB412D691CD7C8AF /* SidebarView.swift */; };
+		4259D8CFB88A19639C6AF372 /* RecipeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C51FB0D1F44372172C8A4B01 /* RecipeStore.swift */; };
+		4CBE955E9E92AD751AF911DF /* RecipeBoardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F112886C82CAF84B1D4168C /* RecipeBoardViewModel.swift */; };
+		4EDC6748AC85F5E9E2C5F373 /* RecipeBoardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A34F1F08D3C31427DE82DDE5 /* RecipeBoardApp.swift */; };
+		71AD5DFEC0A6DBA781F32CC8 /* ReusableViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67E465C70BBBB7568FC1AC8D /* ReusableViews.swift */; };
+		7B3A37F06422A7D2582C1F8F /* RecipeLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DA22BF0C036031C56F70323 /* RecipeLibrary.swift */; };
+		A2BEFE1C383E4ECEC7EF6264 /* Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CC6501327667F7C9FA4D9C5 /* Recipe.swift */; };
+		BF3C9B318EB05044E89CEE02 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E70450FFB7897CFE68A3E16 /* ContentView.swift */; };
+		C801B7D737E5CBE30950F228 /* RecipeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A825A3F229292A893015CCCC /* RecipeCardView.swift */; };
+		DC452616C6A9E0F400949633 /* Color+Recipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11F051C1C01122D4E211B2B /* Color+Recipe.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2CC6501327667F7C9FA4D9C5 /* Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recipe.swift; sourceTree = "<group>"; };
+		62AB04DC3CF36EC9F6C3937B /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		67E465C70BBBB7568FC1AC8D /* ReusableViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReusableViews.swift; sourceTree = "<group>"; };
+		6DA22BF0C036031C56F70323 /* RecipeLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeLibrary.swift; sourceTree = "<group>"; };
+		7C78A1388D92B34B93331D84 /* RecipeGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeGridView.swift; sourceTree = "<group>"; };
+		8E70450FFB7897CFE68A3E16 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8F025A4EDB412D691CD7C8AF /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		8F112886C82CAF84B1D4168C /* RecipeBoardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeBoardViewModel.swift; sourceTree = "<group>"; };
+		A11F051C1C01122D4E211B2B /* Color+Recipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Recipe.swift"; sourceTree = "<group>"; };
+		A34F1F08D3C31427DE82DDE5 /* RecipeBoardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeBoardApp.swift; sourceTree = "<group>"; };
+		A825A3F229292A893015CCCC /* RecipeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeCardView.swift; sourceTree = "<group>"; };
+		BFFC6F2CC710D43C2EAC762F /* RecipeBoard.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RecipeBoard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C51FB0D1F44372172C8A4B01 /* RecipeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeStore.swift; sourceTree = "<group>"; };
+		DCCE342ED08B01CAF6D26346 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		58D8C6E4969496BD16B37FCE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A11F051C1C01122D4E211B2B /* Color+Recipe.swift */,
+				8E70450FFB7897CFE68A3E16 /* ContentView.swift */,
+				A825A3F229292A893015CCCC /* RecipeCardView.swift */,
+				62AB04DC3CF36EC9F6C3937B /* RecipeDetailView.swift */,
+				7C78A1388D92B34B93331D84 /* RecipeGridView.swift */,
+				67E465C70BBBB7568FC1AC8D /* ReusableViews.swift */,
+				DCCE342ED08B01CAF6D26346 /* SettingsView.swift */,
+				8F025A4EDB412D691CD7C8AF /* SidebarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6FCBFCFD6ED49B9C2F57D3D3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2CC6501327667F7C9FA4D9C5 /* Recipe.swift */,
+				6DA22BF0C036031C56F70323 /* RecipeLibrary.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		869F083567BC72099D96418C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C51FB0D1F44372172C8A4B01 /* RecipeStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8F9D3F7E48C3F98524EA6975 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8F112886C82CAF84B1D4168C /* RecipeBoardViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		C89508C206867A2C4B2B3CC8 = {
+			isa = PBXGroup;
+			children = (
+				F42E358A53F2C264EE756398 /* RecipeBoard */,
+				CC3B2BD3E3F0F15861A09080 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CC3B2BD3E3F0F15861A09080 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BFFC6F2CC710D43C2EAC762F /* RecipeBoard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F42E358A53F2C264EE756398 /* RecipeBoard */ = {
+			isa = PBXGroup;
+			children = (
+				A34F1F08D3C31427DE82DDE5 /* RecipeBoardApp.swift */,
+				6FCBFCFD6ED49B9C2F57D3D3 /* Models */,
+				869F083567BC72099D96418C /* Services */,
+				8F9D3F7E48C3F98524EA6975 /* ViewModels */,
+				58D8C6E4969496BD16B37FCE /* Views */,
+			);
+			path = RecipeBoard;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		007AB81BD520D0DE1208F987 /* RecipeBoard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53F66577930759CEF1C0B872 /* Build configuration list for PBXNativeTarget "RecipeBoard" */;
+			buildPhases = (
+				2131C9A56BE448EA268B164A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RecipeBoard;
+			packageProductDependencies = (
+			);
+			productName = RecipeBoard;
+			productReference = BFFC6F2CC710D43C2EAC762F /* RecipeBoard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		13EA4A611E0EA6C25D076D32 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					007AB81BD520D0DE1208F987 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D2C6283B54FA5CB97ED48FE1 /* Build configuration list for PBXProject "RecipeBoard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = C89508C206867A2C4B2B3CC8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CC3B2BD3E3F0F15861A09080 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				007AB81BD520D0DE1208F987 /* RecipeBoard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2131C9A56BE448EA268B164A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC452616C6A9E0F400949633 /* Color+Recipe.swift in Sources */,
+				BF3C9B318EB05044E89CEE02 /* ContentView.swift in Sources */,
+				A2BEFE1C383E4ECEC7EF6264 /* Recipe.swift in Sources */,
+				4EDC6748AC85F5E9E2C5F373 /* RecipeBoardApp.swift in Sources */,
+				4CBE955E9E92AD751AF911DF /* RecipeBoardViewModel.swift in Sources */,
+				C801B7D737E5CBE30950F228 /* RecipeCardView.swift in Sources */,
+				2699978517C42A99913672E9 /* RecipeDetailView.swift in Sources */,
+				0BFFBFCB961E381F3400FC10 /* RecipeGridView.swift in Sources */,
+				7B3A37F06422A7D2582C1F8F /* RecipeLibrary.swift in Sources */,
+				4259D8CFB88A19639C6AF372 /* RecipeStore.swift in Sources */,
+				71AD5DFEC0A6DBA781F32CC8 /* ReusableViews.swift in Sources */,
+				10753E2BF2EE87EB63567FE6 /* SettingsView.swift in Sources */,
+				3C9E2DC8CB5E2F3D16090309 /* SidebarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		62F4815217E676D1F0E0ED0D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.diongusija.RecipeBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		733A433642342FA6DD7D9676 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.diongusija.RecipeBoard;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		CF61407C4569D304278727E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F7F0A524AAE27CBB7C8445BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		53F66577930759CEF1C0B872 /* Build configuration list for PBXNativeTarget "RecipeBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				733A433642342FA6DD7D9676 /* Debug */,
+				62F4815217E676D1F0E0ED0D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2C6283B54FA5CB97ED48FE1 /* Build configuration list for PBXProject "RecipeBoard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7F0A524AAE27CBB7C8445BD /* Debug */,
+				CF61407C4569D304278727E6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 13EA4A611E0EA6C25D076D32 /* Project object */;
+}
